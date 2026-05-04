@@ -6,6 +6,11 @@ description: |
   YouTube/Bilibili/Google检索到的学习资料和视频。
   双轨运行：学习模式（系统教学）与执行模式（技能代劳）。
   触发词：「系统在吗」「系统觉醒」「我想学」「解锁天赋」「技能树」「学习技能」。
+metadata:
+  openclaw:
+    requires:
+      bins: []
+      env: []
 ---
 
 # 系统觉醒 · System Awakening
